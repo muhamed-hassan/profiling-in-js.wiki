@@ -1,3 +1,5 @@
+![the_beginning_of____by_cicsdb2_dh97aox-pre](https://github.com/user-attachments/assets/eb516239-3026-4bc1-be01-4785280bbb6b)
+
 # Why React?
 
 Profiling POC in plain Javascript to see later the benefit of using [React](https://en.wikipedia.org/wiki/React_(JavaScript_library)) as a development framework like:
